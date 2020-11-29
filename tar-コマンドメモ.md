@@ -1,6 +1,6 @@
 # 圧縮
 ```sh
-tar cf basename.tar.gz basename.rb
+tar czf basename.tar.gz basename.rb
 ```
 
 # 解凍
