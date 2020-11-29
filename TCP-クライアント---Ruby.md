@@ -1,3 +1,4 @@
+```ruby
 #!/usr/bin/env ruby
 
 require 'socket'
@@ -14,3 +15,4 @@ begin
 rescue
     retry
 end
+```
