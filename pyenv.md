@@ -3,7 +3,7 @@ git clone https://github.com/pyenv/pyenv ~/.pyenv
 echo export PATH=\"\$HOME/.pyenv/bin:\$PATH\" >> ~/.bashrc
 echo 'eval "$(pyenv init -)"' >> ~/.bashrc
 source ~/.bashrc
-sudo apt install -y \
+sudo -E apt install -y \
 build-essential \
 libffi-dev \
 libssl-dev \
