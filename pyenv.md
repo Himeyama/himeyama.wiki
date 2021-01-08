@@ -15,8 +15,8 @@ git clone https://github.com/pyenv/pyenv ~/.pyenv
 echo export PATH=\"\$HOME/.pyenv/bin:\$PATH\" >> ~/.bashrc
 echo 'eval "$(pyenv init -)"' >> ~/.bashrc
 source ~/.bashrc
-pyenv install 3.9.0
-pyenv global 3.9.0
+pyenv install 3.9.1
+pyenv global 3.9.1
 ```
 
 
