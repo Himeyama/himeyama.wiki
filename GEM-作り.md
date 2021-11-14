@@ -39,7 +39,7 @@ spec.add_runtime_dependency '<GEM 名>'
 
 # ビルドの設定
 ```rb
-spec.extensions    = %w[ext/cuda/nmf/extconf.rb]
+spec.extensions    = %w[ext/<GEM 名>/extconf.rb]
 ```
 
 # 開発環境依存パッケージの設定
