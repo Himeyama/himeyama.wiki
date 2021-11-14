@@ -45,3 +45,8 @@ spec.add_runtime_dependency '<GEM 名>'
 mkdir -p ext/<GEM 名>
 ```
 
+# +Rust
+```bash
+cd ext/<GEM 名>
+cargo new rustby --lib
+```
