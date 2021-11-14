@@ -1,0 +1,36 @@
+# GEM テンプレートの作成
+```bash
+bundle gem <GEM 名> -t
+```
+
+# Rakefile
+```bash
+require 'rake/extensiontask'
+
+Rake::ExtensionTask.new('cuda/nmf') do |ext|
+  ext.lib_dir = 'ext'
+end
+```
+を追加
+
+# <GEM 名>.gemspec
+概要や説明、ホームページを設定する。
+
+## バージョンの変更
+```rb
+spec.required_ruby_version = '>= 2.5.0'
+```
+に変更。
+
+## ライセンスの設定
+```rb
+spec.license = 'MIT'
+```
+
+## 依存するライブラリの追加
+```rb
+spec.add_runtime_dependency '<GEM 名>'
+```
+
+# Gemfile
+`gemspec` 以下を削除
