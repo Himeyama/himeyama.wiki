@@ -40,8 +40,8 @@ spec.add_runtime_dependency '<GEM 名>'
 # Gemfile
 `gemspec` 以下を削除
 
-# `ext/` を作成
+# `ext/<GEM 名>` を作成
 ```bash
-mkdir ext
+mkdir -p ext/<GEM 名>
 ```
 
