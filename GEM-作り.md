@@ -7,7 +7,7 @@ bundle gem <GEM 名> -t
 ```bash
 require 'rake/extensiontask'
 
-Rake::ExtensionTask.new('rustby') do |ext|
+Rake::ExtensionTask.new('<GEM 名>') do |ext|
   ext.lib_dir = 'ext'
 end
 ```
