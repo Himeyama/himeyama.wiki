@@ -50,3 +50,8 @@ mkdir -p ext/<GEM 名>
 cd ext/<GEM 名>
 cargo new rustby --lib
 ```
+
+```toml
+[lib]
+crate-type = ["cdylib"]
+```
