@@ -16,6 +16,11 @@ end
 # <GEM 名>.gemspec
 概要や説明、ホームページを設定する。
 
+## ライブラリ場所の設定
+```rb
+spec.require_paths = %w[lib ext]
+```
+
 ## バージョンの変更
 ```rb
 spec.required_ruby_version = '>= 2.5.0'
@@ -34,3 +39,9 @@ spec.add_runtime_dependency '<GEM 名>'
 
 # Gemfile
 `gemspec` 以下を削除
+
+# `ext/` を作成
+```bash
+mkdir ext
+```
+
