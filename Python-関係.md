@@ -20,6 +20,13 @@ conda remove -n <NAME> --all
 pip install --upgrade pip
 ```
 
+> Pandas
+https://pandas.pydata.org/docs/getting_started/install.html
+
+```py
+pip install pandas
+```
+
 > Tensorflow
 https://www.tensorflow.org/install?hl=ja
 
