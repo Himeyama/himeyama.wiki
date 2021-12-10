@@ -1,0 +1,35 @@
+# conda
+## 仮想環境一覧
+```py
+conda info -e 
+```
+
+## 仮想環境作成
+```py
+conda create -n <NAME> python=3.8
+```
+
+## 仮想環境削除
+```py
+conda remove -n <NAME> --all
+```
+
+# インストール
+> pip のアップデート
+```
+pip install --upgrade pip
+```
+
+> Tensorflow
+https://www.tensorflow.org/install?hl=ja
+
+```py
+pip install tensorflow
+```
+
+> jupyterlab
+https://jupyter.org/install
+
+```py
+pip install jupyterlab
+```
