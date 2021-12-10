@@ -13,3 +13,7 @@ conda create -n <NAME> python=3.8
 conda remove -n <NAME> --all
 ```
 
+# Tensorflow のインストール
+```py
+conda install tensorflow-gpu
+```
