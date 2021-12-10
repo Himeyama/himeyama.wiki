@@ -6,6 +6,7 @@ conda info -e
 # 仮想環境作成
 ```py
 conda create -n <NAME> python=3.8
+```
 
 # 仮想環境削除
 ```py
