@@ -12,3 +12,6 @@ conda create -n <NAME> python=3.8
 ```py
 conda remove -n <NAME> --all
 ```
+
+# Tensorflow インストール
+https://www.tensorflow.org/install?hl=ja
