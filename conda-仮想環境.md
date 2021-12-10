@@ -12,14 +12,3 @@ conda create -n <NAME> python=3.8
 ```py
 conda remove -n <NAME> --all
 ```
-
-# インストール
-> tensorflow
-```py
-conda install tensorflow-gpu
-```
-
-> jupyterlab
-```py
-conda install jupyterlab
-```
