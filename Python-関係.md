@@ -33,3 +33,8 @@ https://jupyter.org/install
 ```py
 pip install jupyterlab
 ```
+
+> kaggle
+```py
+pip install kaggle
+```
