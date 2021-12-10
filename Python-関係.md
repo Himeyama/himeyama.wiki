@@ -35,6 +35,9 @@ pip install jupyterlab
 ```
 
 > kaggle
+
+https://www.kaggle.com/himeyama/account
+から、[Create New API Token] をクリックし、`kaggle.json` をダウンロードし、`~/.kaggle/` 下に配置。
 ```py
 pip install kaggle
 ```
