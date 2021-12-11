@@ -48,3 +48,8 @@ https://www.kaggle.com/himeyama/account
 ```py
 pip install kaggle
 ```
+
+> cudf
+```bash
+conda install -c rapidsai/label/cuda10.2 cudf
+```
