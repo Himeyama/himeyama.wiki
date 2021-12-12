@@ -8,6 +8,8 @@ df.to_csv("foo.csv")
 ```
 
 > pickle 書き込み
+
+https://pandas.pydata.org/pandas-docs/stable/user_guide/io.html#pickling
 ```py
 df.to_pickle("foo.pkl")
 ```
