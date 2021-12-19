@@ -1,4 +1,4 @@
-- Python 3.9
+- Python 3.9.9 https://www.python.org/downloads/release/python-399/
 - Cuda 11.2
 
 **注意:** Python は **公式サイト** からインストールすること。
