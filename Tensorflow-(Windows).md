@@ -1,3 +1,8 @@
+- Python 3.9
+- Cuda 11.2
+
+**注意:** Python は **公式サイト** からインストールすること。
+
 ```ps
 python -m venv tensorflow-gpu
 .\tensorflow-gpu\Scripts\activate
