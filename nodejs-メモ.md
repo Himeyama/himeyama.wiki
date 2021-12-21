@@ -11,9 +11,9 @@ npm init -y
 ## オプション
 |オプション|機能|
 |:--:|:--:|
-|(なし)|dependencies (package.json)|
-|-D|devDependencies (package.json)|
-|-g|グローバル|
+|(なし), --save, -S|dependencies (package.json)|
+|-D, --save-dev|devDependencies (package.json)|
+|-g, --global|グローバル|
 
 > 例: electron のインストール
 ```bash
