@@ -19,3 +19,6 @@ npm init -y
 ```bash
 npm i -D electron@latest
 ```
+
+https://www.electronjs.org/ja/docs/latest/tutorial/quick-start
+
