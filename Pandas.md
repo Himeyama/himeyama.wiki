@@ -1,4 +1,23 @@
-Pandas のオブジェクトは `df`
+# Pandas メモ
+以下, Pandas のオブジェクトは `df`
+
+## 読み込み
+```py
+df = pd.read_csv('train.csv')
+```
+
+## 条件
+> 条件
+```py
+(df['country'] == 'Finland')
+```
+
+> 複数条件
+```py
+(df['country'] == 'Finland') & (df['store'] == 'Mart')
+```
+
+--- 
 
 > CSV の書き込み
 
