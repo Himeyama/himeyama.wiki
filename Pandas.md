@@ -6,6 +6,11 @@
 df = pd.read_csv('train.csv')
 ```
 
+## 列の取り出し
+```py
+df[['date','num_sold']]
+```
+
 ## 条件
 > 条件
 ```py
