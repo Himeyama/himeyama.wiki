@@ -5,7 +5,7 @@ adb -s <Device ID> shell pm list packages -f `| grep <APP ID>
 
 > apk の転送
 ```ps1
-adb -s STP0220416003856 pull /data/app/xxx/base.apk
+adb -s <Device ID> pull /data/app/xxx/base.apk
 ```
 
 > WSA に接続
