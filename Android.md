@@ -1,3 +1,14 @@
+# アーキテクチャー
+アーキテクチャーを調べる
+```bash
+uname -a
+```
+
+コンパイラをインストール (パソコン側)
+```bash
+sudo apt install gcc-10-aarch64-linux-gnu
+```
+
 > apk の場所を検索
 ```ps1
 adb -s <Device ID> shell pm list packages -f `| grep <APP ID>
