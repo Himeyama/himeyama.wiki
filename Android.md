@@ -6,7 +6,7 @@ uname -a
 
 コンパイラをインストール (パソコン側)
 ```bash
-sudo apt install gcc-10-aarch64-linux-gnu
+sudo apt install gcc-aarch64-linux-gnu
 ```
 
 > apk の場所を検索
