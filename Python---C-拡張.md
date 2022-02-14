@@ -24,3 +24,12 @@ PyInit_hello(void){
     return PyModule_Create(&mod_hello);
 }
 ```
+
+```Makefile
+CC = gcc
+PY_LIB = /home/hikari/anaconda3/lib
+PY_INC = /home/hikari/anaconda3/include/python3.9
+
+hello.so: hello.c
+	$(CC) $< -I$(PY_INC) -L$(PY_LIB) -lpython3.9 -shared -o $@
+```
