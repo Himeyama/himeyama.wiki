@@ -19,6 +19,15 @@ Linux version 5.10.60.1-microsoft-standard-WSL2 (oe-user@oe-host) (x86_64-msft-l
 NVIDIA Docker を経由して既存の Linux ワークフローや WSL を含む PyTorch または TensorFlow のインストールを
 使用し始めることができる。
 
+**wsl の NVIDIA ドライバーは不要**
+
+`nvidia-smi` を実行するとエラーが出るので、`nvtop` をインストールする。
+
+```bash
+sudo apt update -y
+sudo apt install nvtop -y
+```
+
 # 参考
 https://docs.microsoft.com/ja-jp/windows/ai/directml/gpu-cuda-in-wsl
 
