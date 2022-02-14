@@ -28,6 +28,9 @@ sudo apt update -y
 sudo apt install nvtop -y
 ```
 
+## CUDA Toolkit のインストール
+https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=11&target_type=exe_local
+
 # 参考
 https://docs.microsoft.com/ja-jp/windows/ai/directml/gpu-cuda-in-wsl
 
