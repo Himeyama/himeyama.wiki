@@ -29,6 +29,8 @@ sudo apt install nvtop -y
 ```
 
 ## CUDA Toolkit のインストール
+https://developer.nvidia.com/cuda-toolkit-archive
+
 ```bash
 sudo apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/7fa2af80.pub
 # sudo apt-key add 7fa2af80.pub
