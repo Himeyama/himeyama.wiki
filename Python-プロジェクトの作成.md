@@ -16,4 +16,8 @@ poetry new PROJECT_NAME
 poetry add PIP_PACKAGE
 ```
 
-
+# Pip パッケージの作成
+```sh
+poetry build
+```
+ 
