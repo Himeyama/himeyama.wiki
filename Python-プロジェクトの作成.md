@@ -31,6 +31,11 @@ ERROR tests/test_xxxxx.py - TypeError: required field "lineno" missing from alia
 poetry add PIP_PACKAGE
 ```
 
+> パッケージのアップデート
+```sh
+poetry update package
+```
+
 # Pip パッケージの作成
 ```sh
 poetry build
