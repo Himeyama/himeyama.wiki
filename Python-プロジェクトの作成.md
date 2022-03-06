@@ -31,6 +31,12 @@ ERROR tests/test_xxxxx.py - TypeError: required field "lineno" missing from alia
 poetry add PIP_PACKAGE
 ```
 
+> flake8 のインストール
+flake8 が `pyproject.toml` に対応していないので、`pyproject-flake8` をインストールする (将来的にできるようになるかも。)
+```sh
+poetry add -D pyproject-flake8
+```
+
 > パッケージのアップデート
 ```sh
 poetry update package
