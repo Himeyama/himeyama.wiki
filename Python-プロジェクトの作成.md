@@ -37,6 +37,12 @@ flake8 が `pyproject.toml` に対応していないので、`pyproject-flake8` 
 poetry add -D pyproject-flake8
 ```
 
+> autopep8 のインストール
+フォーマッタ。
+```sh
+poetry add -D autopep8
+```
+
 > パッケージのアップデート
 ```sh
 poetry update package
