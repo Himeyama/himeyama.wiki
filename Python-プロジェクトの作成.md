@@ -45,7 +45,7 @@ poetry add -D autopep8
 
 > パッケージのアップデート
 ```sh
-poetry update package
+poetry update
 ```
 
 # VSCode で開発
