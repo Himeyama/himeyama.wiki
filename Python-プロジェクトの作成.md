@@ -36,6 +36,11 @@ poetry add PIP_PACKAGE
 poetry update package
 ```
 
+# 実行
+```sh
+poetry run python xxxxx/xxxxx.py
+```
+
 # テスト
 `tests/test_xxxxx.py` にテストコードを記述し以下を実行。
 ```sh
