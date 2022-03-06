@@ -48,6 +48,13 @@ poetry add -D autopep8
 poetry update package
 ```
 
+# VSCode で開発
+```sh
+poetry config virtualenvs.in-project true
+```
+
+`Ctrl` + `Shift` + `P` で "Python: Select Interpreter" を選択し、Poetry のものを選ぶ。
+
 # 実行
 ```sh
 poetry run python xxxxx/xxxxx.py
