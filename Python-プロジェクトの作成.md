@@ -36,6 +36,12 @@ poetry add PIP_PACKAGE
 poetry update package
 ```
 
+# テスト
+`tests/test_xxxxx.py` にテストコードを記述し以下を実行。
+```sh
+poetry run pytest
+```
+
 # Pip パッケージの作成
 ```sh
 poetry build
