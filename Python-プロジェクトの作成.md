@@ -11,6 +11,21 @@ python -m pip install poetry
 poetry new PROJECT_NAME
 ```
 
+`pytest` にバグがあるらしいので、書き換えておく。(https://stackoverflow.com/questions/69528842/an-error-while-trying-to-execute-tests-on-python-3-10-with-pytest)
+```sh
+E   TypeError: required field "lineno" missing from alias
+=================================================================== short test summary info =================================================================== 
+ERROR tests/test_xxxxx.py - TypeError: required field "lineno" missing from alias
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+====================================================================== 1 error in 0.12s ======================================================================= 
+```
+
+```diff
+[tool.poetry.dev-dependencies]
+- pytest = "^5.2"
++ pytest = "^7.0.1"
+```
+
 > 依存パッケージの追加
 ```sh
 poetry add PIP_PACKAGE
