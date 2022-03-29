@@ -1,4 +1,4 @@
-## プロセスを取得 (Get-Process)
+## プロセスを取得 (Get-Process / Alias: ps)
 > オプションなし
 ```ps1
 > Get-Process
