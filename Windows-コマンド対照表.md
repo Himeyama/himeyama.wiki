@@ -8,7 +8,7 @@
 
 > オプションなし
 ```ps1
-> Get-Process
+> ps
 
 Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 -------  ------    -----      -----     ------     --  -- -----------
@@ -17,7 +17,7 @@ Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 
 > プロセス名を指定
 ```ps1
-> Get-Process -Name firefox
+> ps -n firefox
 
 Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 -------  ------    -----      -----     ------     --  -- -----------
@@ -28,7 +28,7 @@ Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 
 > プロセス名 (一部) を指定
 ```ps1
-> Get-Process -Name *pad
+> ps -n *pad
 
 Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 -------  ------    -----      -----     ------     --  -- -----------
@@ -39,7 +39,7 @@ Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 
 > PID を指定
 ```ps1
-> Get-Process -Id 0
+> ps -id 0
 
 Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 -------  ------    -----      -----     ------     --  -- -----------
@@ -47,3 +47,17 @@ Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 ```
 
 ## プロセスの終了 (kill / Stop-Process)
+
+### 主なオプション
+|オプション|説明|
+|:--|:--|
+|-n (-Name)|プロセス名を指定|
+|-id (-Id)|PID を指定|
+
+```ps1
+> kill -n notepad
+```
+
+```ps1
+> 
+```
