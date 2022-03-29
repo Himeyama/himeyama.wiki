@@ -1,0 +1,40 @@
+## プロセスを取得 (Get-Process)
+> オプションなし
+```ps1
+> Get-Process
+
+Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
+-------  ------    -----      -----     ------     --  -- -----------
+...
+```
+
+> プロセス名を指定
+```ps1
+> Get-Process -Name firefox
+
+Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
+-------  ------    -----      -----     ------     --  -- -----------
+    457      35    63712      94332       0.53   2692   1 firefox
+    398      25    26640      33176       0.06   3608   1 firefox
+
+```
+
+> プロセス名 (一部) を指定
+```ps1
+> Get-Process -Name *pad
+
+Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
+-------  ------    -----      -----     ------     --  -- -----------
+    697      36    47924      70292       0.39  25352   1 Notepad
+    346      95    24520      62352       0.88  23204   1 wordpad
+
+``
+
+> PID を指定
+```ps1
+> Get-Process -Id 0
+
+Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
+-------  ------    -----      -----     ------     --  -- -----------
+      0       0       60          8                 0   0 Idle
+```
