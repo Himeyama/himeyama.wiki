@@ -1,4 +1,4 @@
-## プロセスを取得 (Get-Process / Alias: ps)
+## プロセスを取得 (ps / Get-Process)
 
 ### 主なオプション
 |オプション|説明|
@@ -45,3 +45,5 @@ Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 -------  ------    -----      -----     ------     --  -- -----------
       0       0       60          8                 0   0 Idle
 ```
+
+## プロセスの終了 (kill / Stop-Process)
