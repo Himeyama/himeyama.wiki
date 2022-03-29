@@ -3,7 +3,7 @@
 ### 主なオプション
 |オプション|説明|
 |:--|:--|
-|-n (-Name)|プロセス名を指定|
+|-n (-Name)|プロセス名を明示的に指定 (オプションがなくてもよい)|
 |-id (-Id)|PID を指定|
 
 > オプションなし
@@ -17,7 +17,7 @@ Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 
 > プロセス名を指定
 ```ps1
-> ps -n firefox
+> ps firefox
 
 Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 -------  ------    -----      -----     ------     --  -- -----------
@@ -28,7 +28,7 @@ Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 
 > プロセス名 (一部) を指定
 ```ps1
-> ps -n *pad
+> ps *pad
 
 Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 -------  ------    -----      -----     ------     --  -- -----------
@@ -52,12 +52,20 @@ Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 |オプション|説明|
 |:--|:--|
 |-n (-Name)|プロセス名を指定|
-|-id (-Id)|PID を指定|
+|-id (-Id)|PID を明示的に指定 (オプションがなくてもよい)|
 
+> プロセス名を指定しプロセスを終了
 ```ps1
 > kill -n notepad
 ```
 
+> PID を与えプロセスを終了
 ```ps1
-> 
+> ps notepad
+
+Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
+-------  ------    -----      -----     ------     --  -- -----------
+    690      36    47472      68880       0.42  26008   1 Notepad
+
+> kill 26008
 ```
