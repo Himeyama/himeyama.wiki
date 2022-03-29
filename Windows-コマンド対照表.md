@@ -69,3 +69,32 @@ Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 
 > kill 26008
 ```
+
+## プロセスの開始 (start / Start-Process)
+
+### 主なオプション
+|オプション|説明|
+|:--|:--|
+|-v runas (-Verb runAs)|管理者権限で起動|
+|-wi h (-WindowStyle Hidden)|ウィンドウを表示せずに起動|
+
+> プロセスの開始
+```ps1
+> start notepad
+```
+
+> 管理者権限でターミナルを起動 (-v runas)
+```ps1
+> start -v runas wt
+```
+
+> ウィンドウを表示せずに起動 (-wi h)
+```ps1
+> start -wi h notepad # ウィンドウは表示されない
+> ps notepad
+
+Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
+-------  ------    -----      -----     ------     --  -- -----------
+    634      34    36512      62848       0.28  21536   1 Notepad
+
+```
