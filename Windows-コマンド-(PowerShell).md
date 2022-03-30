@@ -61,6 +61,12 @@ Mode                 LastWriteTime         Length Name
 > rm -Fo dir
 ```
 
+## ファイルの移動・名前の変更 (mv / Move-Item)
+```ps1
+> mkdir hoge
+> mv hoge piyo
+```
+
 # プロセス操作
 ## プロセスを取得 (ps / Get-Process)
 
