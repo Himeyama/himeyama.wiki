@@ -67,6 +67,29 @@ Mode                 LastWriteTime         Length Name
 > mv hoge piyo
 ```
 
+# ファイルの圧縮・展開
+## ファイルの圧縮 (tar)
+### 主なオプション
+|オプション|説明|
+|:--|:--|
+|-x|展開|
+|-z|gzip (tar.gz) で圧縮|
+|-j|bzip2 (tar.bz2) で圧縮|
+|-J|xz で圧縮|
+|-f|ファイルを指定|
+|-v|詳細を表示|
+
+`-z`、`-j` 及び `-J` は拡張子で推定可能であるため不要。
+
+```ps1
+> tar cf tarball.tar.gz file1 file2
+```
+
+## ファイルの展開
+```ps1
+> tar xf tarball.tar.gz
+```
+
 # プロセス操作
 ## プロセスを取得 (ps / Get-Process)
 
