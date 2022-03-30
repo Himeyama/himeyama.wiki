@@ -67,6 +67,27 @@ Mode                 LastWriteTime         Length Name
 > mv hoge piyo
 ```
 
+## ファイルの表示
+### テキストを表示 (cat / Get-Content)
+```ps1
+> cat .\LoremIpsum.txt
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+```
+
+## テキストの先頭を表示 (cat -to / Get-Content -TotalCount)
+```ps1
+> cat -to 2 .\LoremIpsum.txt
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+```
+
+## テキストの末尾を表示 (cat -last / Get-Content -Last)
+```ps1
+> cat -Last 2 .\LoremIpsum.txt
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+```
+
 # ファイルの圧縮・展開
 ## ファイルの圧縮 (tar)
 ### 主なオプション
