@@ -1,3 +1,67 @@
+# ディレクトリ操作
+## ディレクトリの場所を変更 (cd / Set-Location)
+```ps1
+PS C:\> cd
+PS C:\Users\user> cd ..
+PS C:\Users> cd -
+PS C:\Users\user>
+```
+
+## ディレクトリの場所を表示 (pwd / Get-Location)
+```ps1
+> pwd
+
+Path
+----
+C:\Users\user
+
+```
+
+## ディレクトリの作成 (mkdir / New-Item -ItemType Directory)
+```ps1
+> mkdir dir
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          2022/03/30    16:04                dir
+
+```
+
+## ファイルの作成 (ni / New-Item)
+```ps1
+> ni file
+
+    Directory: C:\Users\user
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          2022/03/30    16:05              0 file
+
+```
+
+## ファイル・ディレクトリの削除 (rm / Remove-Item)
+### 主なオプション
+|オプション|説明|
+|:--|:--|
+|-r (-Recurse)|再帰的に削除|
+|-fo (-Force)|強制的に削除|
+
+> ファイルまたは空のディレクトリの場合
+```ps1
+> rm dir
+```
+
+> ディレクトリ内にファイルが存在する場合
+```ps1
+> rm -r dir
+```
+
+> ファイルを強制的に削除する場合
+```ps1
+> rm -Fo dir
+```
+
+# プロセス操作
 ## プロセスを取得 (ps / Get-Process)
 
 ### 主なオプション
