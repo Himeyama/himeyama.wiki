@@ -56,3 +56,5 @@ pip install -U pip setuptools
 pip install poetry # パッケージマネージャー
 ```
 
+*Note: Linux Brew をインストールしている状況下では一部のパッケージが動かない場合あり*
+
