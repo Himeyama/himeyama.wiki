@@ -10,5 +10,5 @@ qemu-system-x86_64 -hda ubuntu-22.04.qcow2 -m 4G -cdrom /mnt/c/Users/hikari/Down
 
 > 起動
 ```sh
-
+qemu-system-x86_64 -hda ubuntu-22.04.qcow2 -m 4G --enable-kvm -usb
 ```
