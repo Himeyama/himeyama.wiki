@@ -29,3 +29,9 @@ dc=example,dc=com
 ```
 cn=admin,dc=example,dc=com
 ```
+
+## ホームディレクトリの自動生成
+> /etc/pam.d/system-auth に以下を作成
+```
+session required pam_mkhomedir.so skel=/etc/skel umask=0022
+```
