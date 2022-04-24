@@ -1,22 +1,34 @@
+## libnss-ldapd のインストール
 ```sh
 sudo apt update
-sudo apt install libnss-ldapd ldap-auth-config
+sudo apt install libnss-ldapd
+
+# 必要であれば
+# sudo apt install ldap-auth-config
 ```
 
+nslcd と libnss-ldapd の設定画面が出るので、適当に設定する。
+
 > nslcd の設定
+
+![Configuring nslcd (1)]()
+
+![Configuring nslcd (2)]()
+
+再設定を行いたい場合は以下のようにする。
 ```sh
 sudo dpkg-reconfigure nslcd
 ```
 
-> LDAP server Uniform Resource Identifier:
-```
-ldap://ip:port/
+> libnss-ldapd の設定
+
+![Configuring libnss-ldapd (2)]()
+
+再設定を行いたい場合は以下のようにする。
+```sh
+sudo dpkg-reconfigure nslcd
 ```
 
-> LDAP サーバの検索ベース:
-```
-dc=example,dc=com
-```
 
 ## 設定する名前サービス (/etc/nsswhich.conf):
 > TUI で設定
@@ -24,6 +36,7 @@ dc=example,dc=com
 sudo dpkg-reconfigure libnss-ldapd
 ```
 
+> 手動で行う場合 (sudo nano /etc/nsswhich.conf)
 ```diff
 - passwd:         files systemd
 + passwd:         files systemd ldap
@@ -35,18 +48,15 @@ sudo dpkg-reconfigure libnss-ldapd
 + hosts:          files mdns4_minimal [NOTFOUND=return] dns ldap
 ```
 
-> LDAP account for root:
-```
-cn=admin,dc=example,dc=com
-```
-
 ## ホームディレクトリの自動生成
 > TUI で追加
 ```sh
 sudo pam-auth-update
 ```
 
-> 手動で追加する場合は /etc/pam.d/common-session に以下を追加
+![PAM configuration]()
+
+> 手動で追加する場合は (sudo nano /etc/pam.d/common-session) に以下を追加
 ```
 session optional                        pam_mkhomedir.so
 ```
