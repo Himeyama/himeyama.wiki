@@ -60,3 +60,15 @@ sudo pam-auth-update
 ```
 session optional                        pam_mkhomedir.so
 ```
+
+## nslcd (Name Service LDAP Connection Daemon) の再起動
+再起動すると、LDAP の情報を認識するようになる。
+
+```sh
+sudo service nslcd restart
+```
+
+## 接続確認
+```sh
+getent passwd
+```
