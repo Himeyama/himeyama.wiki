@@ -3,6 +3,11 @@ sudo apt update
 sudo apt install libnss-ldapd ldap-auth-config
 ```
 
+> nslcd の設定
+```sh
+sudo dpkg-reconfigure nslcd
+```
+
 > LDAP server Uniform Resource Identifier:
 ```
 ldap://ip:port/
@@ -13,7 +18,12 @@ ldap://ip:port/
 dc=example,dc=com
 ```
 
-> 設定する名前サービス (/etc/nsswhich.conf):
+## 設定する名前サービス (/etc/nsswhich.conf):
+> TUI で設定
+```sh
+sudo dpkg-reconfigure libnss-ldapd
+```
+
 ```diff
 - passwd:         files systemd
 + passwd:         files systemd ldap
@@ -31,24 +41,12 @@ cn=admin,dc=example,dc=com
 ```
 
 ## ホームディレクトリの自動生成
-> /etc/pam.d/common-session に以下を追加
-```
-session optional                        pam_mkhomedir.so
-```
-
-> /etc/nsswitch.conf の設定
-```sh
-sudo dpkg-reconfigure libnss-ldapd
-```
-
-> pam の設定
-- [ ] ログイン時にホームディレクトリを作成する
-
+> TUI で追加
 ```sh
 sudo pam-auth-update
 ```
 
-> nslcd の設定
-```sh
-sudo dpkg-reconfigure nslcd
+> 手動で追加する場合は /etc/pam.d/common-session に以下を追加
+```
+session optional                        pam_mkhomedir.so
 ```
