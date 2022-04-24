@@ -35,3 +35,20 @@ cn=admin,dc=example,dc=com
 ```
 session optional        pam_mkhomedir.so skel=/etc/skel umask=0002
 ```
+
+> /etc/nsswitch.conf の設定
+```sh
+sudo dpkg-reconfigure libnss-ldapd
+```
+
+> pam の設定
+- [ ] ログイン時にホームディレクトリを作成する
+
+```sh
+sudo pam-auth-update
+```
+
+> nslcd の設定
+```sh
+sudo dpkg-reconfigure nslcd
+```
