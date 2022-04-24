@@ -33,7 +33,7 @@ cn=admin,dc=example,dc=com
 ## ホームディレクトリの自動生成
 > /etc/pam.d/common-session に以下を追加
 ```
-session optional        pam_mkhomedir.so skel=/etc/skel umask=0002
+session optional                        pam_mkhomedir.so
 ```
 
 > /etc/nsswitch.conf の設定
