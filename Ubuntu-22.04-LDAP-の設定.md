@@ -70,5 +70,15 @@ sudo service nslcd restart
 
 ## 接続確認
 ```sh
-getent passwd
+$ getent passwd
+root:x:0:0:root:/root:/bin/bash
+...
 ```
+
+## 注意事項
+- `ldapsearch -x -h localhost -b dc=example,dc=net` で LDAP の情報を参照できる場合にかぎり、
+bind DN が必要な場合は、`ldap-auth-config` を別途インストールして設定したほうがいいかも。
+
+## 補足
+- `getent passwd` で LDAP のユーザーに参照できず、`ldapsearch` コマンドで情報を参照できる場合は、
+LDAP のアクセス権限 (olcAccess) を疑う。
