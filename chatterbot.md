@@ -1,6 +1,7 @@
 https://spacy.io/usage
 
 ```bash
+pip install -U pip setuptools wheel spacy
 python -m spacy download en_core_web_sm
 python -m spacy download ja_core_news_sm
 ```
