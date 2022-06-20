@@ -7,4 +7,5 @@ PS1="\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\
 ```bash
 sudo yum update
 sudo yum install gnome-tweak-tool
+sudo yum install gnome-shell-extension-dash-to-dock
 ```
