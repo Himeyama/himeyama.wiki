@@ -66,6 +66,8 @@ cd yaru
 meson build
 cd build
 sudo ninja install
+
+sudo rm -rf libsass/ sassc sass-spec/ yaru ninja-linux.zip
 ```
 
 ```bash
