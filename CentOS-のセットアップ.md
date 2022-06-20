@@ -45,5 +45,32 @@ gsettings set org.gnome.shell.extensions.dash-to-dock dock-fixed true
 
 ## yaru
 ```bash
-sudo yum install gtk3-devel -y
+sudo yum install pip make gcc g++ automake libtool -y
+python -m pip install -U pip
+python -m pip install meson
+sudo pip install meson
+
+git clone https://github.com/sass/sassc.git
+. sassc/script/bootstrap
+make -C sassc -j
+sudo -E PREFIX='/usr' make -C sassc install
+
+sudo yum install gtk3-devel git inkscape -y
+
+wget https://github.com/ninja-build/ninja/releases/download/v1.11.0/ninja-linux.zip
+unzip ninja-linux.zip
+sudo mv ninja /usr/bin
+
+git clone https://github.com/ubuntu/yaru.git
+cd yaru
+meson build
+cd build
+sudo ninja install
+```
+
+```bash
+gsettings set org.gnome.desktop.interface gtk-theme Yaru-red-dark
+gsettings set org.gnome.desktop.sound theme-name Yaru
+gsettings set org.gnome.desktop.interface icon-theme Yaru-red-dark
+gsettings set org.gnome.desktop.interface cursor-theme Yaru
 ```
