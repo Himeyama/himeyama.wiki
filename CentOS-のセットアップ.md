@@ -42,3 +42,8 @@ gsettings set org.gnome.shell.extensions.dash-to-dock custom-theme-shrink true
 # Dock を隠さない (インテリジェント表示無効)
 gsettings set org.gnome.shell.extensions.dash-to-dock dock-fixed true
 ```
+
+## yaru
+```bash
+sudo yum install gtk3-devel -y
+```
