@@ -9,3 +9,8 @@ sudo yum update
 sudo yum install gnome-tweak-tool
 sudo yum install gnome-shell-extension-dash-to-dock
 ```
+
+> 拡張機能有効
+```bash
+gnome-extensions enable dash-to-dock@gnome-shell-extensions.gcampax.github.com
+```
