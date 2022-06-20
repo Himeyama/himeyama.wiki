@@ -10,7 +10,35 @@ sudo yum install gnome-tweak-tool
 sudo yum install gnome-shell-extension-dash-to-dock
 ```
 
-> 拡張機能有効
+> dash-to-dock
 ```bash
+# 拡張機能の有効化
 gnome-extensions enable dash-to-dock@gnome-shell-extensions.gcampax.github.com
+
+# Dock を引き延ばす
+gsettings set org.gnome.shell.extensions.dash-to-dock extend-height true
+
+# アイコンサイズを 30 に
+gsettings set org.gnome.shell.extensions.dash-to-dock dash-max-icon-size 30
+
+# 透明度を動的に
+gsettings set org.gnome.shell.extensions.dash-to-dock transparency-mode 'DYNAMIC'
+
+# 透明化
+gsettings set org.gnome.shell.extensions.dash-to-dock customize-alphas true
+
+# 透明度
+gsettings set org.gnome.shell.extensions.dash-to-dock background-opacity 0.8
+
+# 透明度最大値
+gsettings set org.gnome.shell.extensions.dash-to-dock max-alpha 0.8
+
+# メニューを先頭に表示
+gsettings set org.gnome.shell.extensions.dash-to-dock show-apps-at-top true
+
+# 余白を小さく
+gsettings set org.gnome.shell.extensions.dash-to-dock custom-theme-shrink true
+
+# Dock を隠さない (インテリジェント表示無効)
+gsettings set org.gnome.shell.extensions.dash-to-dock dock-fixed true
 ```
