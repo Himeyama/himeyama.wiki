@@ -92,3 +92,32 @@ tar xf ubuntu-wallpapers_*.tar.gz
 sudo cp ubuntu-wallpapers-22.04.4/*.jpg /usr/share/backgrounds/
 gsettings set org.gnome.desktop.background picture-uri /usr/share/backgrounds/canvas_by_roytanck.jpg
 ```
+
+## rbenv
+https://github.com/rbenv/ruby-build/wiki
+```bash
+sudo yum install -y bzip2 openssl-devel libffi-devel readline-devel zlib-devel ncurses-devel
+curl -fsSL https://github.com/rbenv/rbenv-installer/raw/HEAD/bin/rbenv-installer | bash
+echo export PATH=\$HOME/.rbenv/bin:\$HOME/.rbenv/shims:\$PATH | tee -a ~/.bashrc
+source ~/.bashrc
+
+# インストール可能なバージョンの確認
+# rbenv install -l
+# rbenv install 3.1.2
+# rbenv global 3.1.2
+```
+
+## pyenv
+https://github.com/pyenv/pyenv/wiki
+```bash
+sudo yum install -y gcc zlib-devel bzip2 bzip2-devel readline-devel sqlite sqlite-devel openssl-devel tk-devel libffi-devel xz-devel
+curl https://pyenv.run | bash
+echo export PATH=\$HOME/.pyenv/bin:\$HOME/.pyenv/shims:\$PATH | tee -a ~/.bashrc
+source ~/.bashrc
+
+# インストール可能なバージョンの確認
+# pyenv install -l
+# pyenv install 3.9.13
+# pyenv global 3.9.13
+# Python -V
+```
