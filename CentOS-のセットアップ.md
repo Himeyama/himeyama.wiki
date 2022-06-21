@@ -84,3 +84,11 @@ sudo sh -c 'echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.m
 sudo yum check-update
 sudo yum -y install code
 ```
+
+## 壁紙
+```bash
+wget http://archive.ubuntu.com/ubuntu/pool/main/u/ubuntu-wallpapers/ubuntu-wallpapers_22.04.4.orig.tar.gz
+tar xf ubuntu-wallpapers_*.tar.gz
+sudo cp ubuntu-wallpapers-22.04.4/*.jpg /usr/share/backgrounds/
+gsettings set org.gnome.desktop.background picture-uri /usr/share/backgrounds/canvas_by_roytanck.jpg
+```
