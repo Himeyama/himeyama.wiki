@@ -5,7 +5,7 @@
 require 'oauth'
 require 'json'
 
-consumer = OAuth::Consumer.new(ENV['TexTra_API_KEY'], ENV['TexTra_API_SECRET'], proxy: ENV['HTTP_PROXY'])
+consumer = OAuth::Consumer.new(ENV['TexTra_API_KEY'], ENV['TexTra_API_SECRET'])
 @endpoint = OAuth::AccessToken.new(consumer)
 
 def translate(text)
