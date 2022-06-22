@@ -7,16 +7,23 @@ require 'net/http'
 require 'json'
 
 consumer = OAuth::Consumer.new(ENV['TexTra_API_KEY'], ENV['TexTra_API_SECRET'], proxy: ENV['HTTP_PROXY'])
-endpoint = OAuth::AccessToken.new(consumer)
+@endpoint = OAuth::AccessToken.new(consumer)
 
-response = endpoint.post(
-  ENV['TexTra_URI_EN_JA'], {
-    key: ENV['TexTra_API_KEY'],
-    type: 'json',
-    name: ENV['TexTra_ID'],
-    text: 'Hello, world!'
-  }
-)
+def translate(text)
+  response = @endpoint.post(
+    ENV['TexTra_URI_EN_JA'], {
+      key: ENV['TexTra_API_KEY'],
+      type: 'json',
+      name: ENV['TexTra_ID'],
+      text: text
+    }
+  )
+  return JSON.parse(response.body)["resultset"]["result"]["text"]
+end
 
-p JSON.parse(response.body)
+while true
+  print("🇺🇸> ")
+  input = gets.chop
+  puts("🇯🇵> #{translate(input)}")
+end
 ```
