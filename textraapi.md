@@ -18,12 +18,14 @@ def translate(text)
       text: text
     }
   )
-  return JSON.parse(response.body)["resultset"]["result"]["text"]
+  JSON.parse(response.body)['resultset']['result']['text']
 end
 
-while true
-  print("🇺🇸> ")
+loop do
+  print('🇺🇸> ')
   input = gets.chop
+  break if input == ':q'
+
   puts("🇯🇵> #{translate(input)}")
 end
 ```
