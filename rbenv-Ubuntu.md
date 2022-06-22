@@ -6,3 +6,10 @@ echo export PATH=\$HOME/.rbenv/bin:\$PATH | tee -a ~/.bashrc
 echo eval \"\$\(rbenv init -\)\" | tee -a ~/.bashrc
 source ~/.bashrc
 ```
+
+```bash
+rbenv install -l
+rbenv install 3.1.2
+rbenv versions
+rbenv global 3.1.2
+```
