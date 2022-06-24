@@ -11,17 +11,6 @@ sudo apt install -y gettext sassc gnome-tweaks gnome-shell-extension-ubuntu-dock
     xrdp
 ```
 
-# VNC
-```bash
-vncserver -geometry 1152x864
-```
-
-> .vnc/xstartup
-```bash
-#!/bin/sh
-exec gnome-session
-```
-
 ## xrdp
 ```bash
 echo export GNOME_SHELL_SESSION_MODE=ubuntu | tee -a ~/.bashrc
