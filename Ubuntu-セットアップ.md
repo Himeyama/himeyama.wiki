@@ -5,13 +5,15 @@ sudo apt install -y gettext sassc gnome-tweaks gnome-shell-extension-ubuntu-dock
 
 ```
 
+# VNC
 ```bash
 vncserver -geometry 1152x864
 ```
 
+# Ubuntu Dock
 ```bash
 # gnome 拡張機能一覧
-gnome-extensions list
+# gnome-extensions list
 
 gnome-extensions enable ubuntu-dock@ubuntu.com
 gsettings set org.gnome.shell disable-user-extensions false
@@ -24,4 +26,18 @@ gsettings set org.gnome.shell.extensions.dash-to-dock custom-theme-shrink true
 gsettings set org.gnome.shell.extensions.dash-to-dock dock-fixed true
 gsettings set org.gnome.shell.extensions.dash-to-dock dock-position 'BOTTOM'
 gsettings set org.gnome.shell.extensions.dash-to-dock dash-max-icon-size 30
+```
+
+## Yaru
+```bash
+sudo apt install -y yaru-theme-icon yaru-theme-gtk yaru-theme-gnome-shell
+gsettings set org.gnome.desktop.interface gtk-theme Yaru-red-dark
+gsettings set org.gnome.desktop.sound theme-name Yaru
+gsettings set org.gnome.desktop.interface icon-theme Yaru-red-dark
+gsettings set org.gnome.desktop.interface cursor-theme Yaru
+```
+
+## Wallpaper
+```bash
+gsettings set org.gnome.desktop.background picture-uri /usr/share/backgrounds/canvas_by_roytanck.jpg
 ```
