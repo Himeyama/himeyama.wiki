@@ -7,7 +7,8 @@ sudo apt update
 sudo apt install -y gettext sassc gnome-tweaks gnome-shell-extension-ubuntu-dock \
     gnome-shell-extensions gnome-shell-extension-prefs \
     language-pack-ja manpages-ja ubuntu-defaults-ja \
-    yaru-theme-icon yaru-theme-gtk yaru-theme-gnome-shell
+    yaru-theme-icon yaru-theme-gtk yaru-theme-gnome-shell \
+    xrdp
 ```
 
 # VNC
@@ -19,6 +20,17 @@ vncserver -geometry 1152x864
 ```bash
 #!/bin/sh
 exec gnome-session
+```
+
+## xrdp
+```bash
+echo export GNOME_SHELL_SESSION_MODE=ubuntu | tee -a ~/.bashrc
+echo export XDG_CURRENT_DESKTOP=ubuntu:GNOME | tee -a ~/.bashrc
+```
+
+> 接続
+```ps1
+ssh sakura -L13389:localhost:3389
 ```
 
 # Ubuntu Dock
