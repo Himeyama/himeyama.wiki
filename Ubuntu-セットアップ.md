@@ -15,6 +15,12 @@ sudo apt install -y gettext sassc gnome-tweaks gnome-shell-extension-ubuntu-dock
 vncserver -geometry 1152x864
 ```
 
+> .vnc/xstartup
+```bash
+#!/bin/sh
+exec gnome-session
+```
+
 # Ubuntu Dock
 ```bash
 # gnome 拡張機能一覧
