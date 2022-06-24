@@ -8,7 +8,7 @@ sudo apt install -y gettext sassc gnome-tweaks gnome-shell-extension-ubuntu-dock
     gnome-shell-extensions gnome-shell-extension-prefs \
     language-pack-ja manpages-ja ubuntu-defaults-ja \
     yaru-theme-icon yaru-theme-gtk yaru-theme-gnome-shell \
-    xrdp
+    xrdp ubuntu-desktop
 ```
 
 ## xrdp
