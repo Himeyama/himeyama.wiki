@@ -1,8 +1,8 @@
 ```bash
 sudo apt update
 sudo apt install -y gettext sassc gnome-tweaks gnome-shell-extension-ubuntu-dock \
-    gnome-shell-extensions gnome-shell-extension-prefs
-
+    gnome-shell-extensions gnome-shell-extension-prefs \
+    language-pack-ja manpages-ja
 ```
 
 # VNC
