@@ -12,11 +12,6 @@ sudo apt install -y gettext sassc gnome-tweaks gnome-shell-extension-ubuntu-dock
 ```
 
 ## xrdp
-```bash
-echo export GNOME_SHELL_SESSION_MODE=ubuntu | tee -a ~/.bashrc
-echo export XDG_CURRENT_DESKTOP=ubuntu:GNOME | tee -a ~/.bashrc
-```
-
 > 接続
 ```ps1
 ssh sakura -L13389:localhost:3389
