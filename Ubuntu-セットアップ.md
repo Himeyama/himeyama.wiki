@@ -39,6 +39,13 @@ gsettings set org.gnome.shell.extensions.dash-to-dock dock-position 'BOTTOM'
 gsettings set org.gnome.shell.extensions.dash-to-dock dash-max-icon-size 30
 ```
 
+## User Theme
+```bash
+gnome-extensions enable user-theme@gnome-shell-extensions.gcampax.github.com
+gsettings set org.gnome.shell.extensions.user-theme name Yaru-red-dark
+gsettings set org.gnome.desktop.wm.preferences button-layout appmenu:minimize,maximize,close
+```
+
 ## Yaru
 ```bash
 gsettings set org.gnome.desktop.interface gtk-theme Yaru-red-dark
