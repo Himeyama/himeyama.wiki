@@ -23,3 +23,15 @@ xfconf-query -c xsettings -np '/Net/IconThemeName' -s 'Yaru'
 xfconf-query -c xsettings -np '/Net/ThemeName' -s 'Yaru-dark'
 ```
 :::
+
+:::note 日本語化
+```bash
+wget -q https://www.ubuntulinux.jp/ubuntu-ja-archive-keyring.gpg -O- | sudo apt-key add -
+wget -q https://www.ubuntulinux.jp/ubuntu-jp-ppa-keyring.gpg -O- | sudo apt-key add -
+sudo wget https://www.ubuntulinux.jp/sources.list.d/focal.list -O /etc/apt/sources.list.d/ubuntu-ja.list
+sudo apt update
+
+sudo apt install -y language-pack-ja manpages-ja ubuntu-defaults-ja
+sudo update-locale LANG=ja_JP.UTF8
+```
+:::
