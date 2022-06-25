@@ -131,3 +131,24 @@ python -m pip install -U pip setuptools wheel
 # パッケージ管理ツールのインストール
 python -m pip install poetry
 ```
+
+## Openssh
+```bash
+sudo dnf install openssh-server
+sudo ssh-keygen -A
+sudo firewall-cmd --zone=public --add-port=22/tcp --permanent
+sudo firewall-cmd --reload
+sudo service ssh start
+```
+
+## xrdp
+```bash
+sudo dnf install -y epel-release xrdp xorgxrdp Xorg
+sudo firewall-cmd --zone=public --add-port=3389/tcp --permanent
+sudo firewall-cmd --reload
+
+# sudo nano /etc/xrdp/xrdp.ini
+sudo service systemd-logind restart
+
+sudo service xrdp start
+```
