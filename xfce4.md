@@ -8,6 +8,9 @@ sudo apt install -y xfce4
 # xrdp のインストール
 sudo apt install -y xrdp
 
+# 電源管理
+sudo apt install -y xfce4-power-manager
+
 # xsession を xfce4 に設定
 echo xfce4-session > ~/.xsession
 
@@ -21,6 +24,7 @@ sudo apt install -y yaru-theme-gtk yaru-theme-icon
 
 xfconf-query -c xsettings -np '/Net/IconThemeName' -s 'Yaru'
 xfconf-query -c xsettings -np '/Net/ThemeName' -s 'Yaru-dark'
+xfconf-query -c xsettings -np '/Net/CursorThemeName' -s 'Yaru'
 ```
 :::
 
