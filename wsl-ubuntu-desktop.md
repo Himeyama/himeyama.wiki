@@ -4,7 +4,7 @@ sudo apt install -y xrdp ubuntu-desktop openssh-server
 
 sudo service xrdp start
 
-echo gnome-shell > ~/.xsession
+echo gnome-shell --x11 -r > ~/.xsession
 
 if [ ! -f $HOME/.ssh/id_ed25519 ]; then
   ssh-keygen -f $HOME/.ssh/id_ed25519 -t ed25519 -N ""
