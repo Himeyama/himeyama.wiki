@@ -18,5 +18,7 @@ sudo service xrdp start
 :::note yaru テーマのインストール
 ```bash
 sudo apt install -y yaru-theme-gtk yaru-theme-icon yaru-theme-sound
+
+xfconf-query -c xsettings -np '/Net/IconThemeName' -s 'Yaru'
 ```
 :::
