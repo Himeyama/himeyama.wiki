@@ -1,3 +1,5 @@
+## インストールとサービス開始
+
 ```bash
 sudo apt install xrdp
 sudo adduser xrdp ssl-cert
@@ -9,17 +11,25 @@ nfig
 sudo service xrdp restart
 ```
 
+> **Note**
+> 
+> サービスが起動しない場合 (Ubuntu 22.04)
+> ```bash
+> lsof -i tcp:3389
+> ```
+> 
+> で `gnome-rem` が存在する場合、「共有」が有効なため無効にする。
+> 
+> ```bash
+> pkill gnome-rem
+> ```
+
 ## 接続
 Windows 11 でログインする。
 "Xorg" モードで、ユーザー名、パスワードを入力してログインする。
 
-## 起動しない場合 (Ubuntu 22.04)
-```bash
-lsof -i tcp:3389
-```
 
-で `gnome-rem` が存在する場合、「共有」が有効なため無効にする。
-
+## ubuntu-dock の表示と設定
 ```bash
-pkill gnome-rem
+gnome-extensions enable ubuntu-dock@ubuntu.com
 ```
