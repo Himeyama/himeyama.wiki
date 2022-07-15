@@ -1,11 +1,19 @@
 ```bash
 sudo apt install xrdp
+sudo adduser xrdp ssl-cert
 
-sudo service xrdp status
-sudo service xrdp start
+# 誰でも X を起動できるようにする
+sed -e 's/allowed_users=console/allowed_users=anybody/g' /etc/X11/Xwrapper.config | sudo tee /etc/X11/Xwrapper.co
+nfig
+
+sudo service xrdp restart
 ```
 
-> 起動しない場合 (Ubuntu 22.04)
+## 接続
+Windows 11 でログインする。
+"Xorg" モードで、ユーザー名、パスワードを入力してログインする。
+
+## 起動しない場合 (Ubuntu 22.04)
 ```bash
 lsof -i tcp:3389
 ```
