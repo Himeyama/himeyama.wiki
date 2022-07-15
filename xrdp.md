@@ -29,7 +29,22 @@ Windows 11 でログインする。
 "Xorg" モードで、ユーザー名、パスワードを入力してログインする。
 
 
-## ubuntu-dock の表示と設定
+## dash-to-dock の表示と設定
 ```bash
-gnome-extensions enable ubuntu-dock@ubuntu.com
+sudo apt install -y git make sassc gettext gnome-shell
+git clone https://github.com/micheleg/dash-to-dock.git
+make -C dash-to-dock install
+
+# 一度ログアウト
+gnome-extensions enable dash-to-dock@micxgx.gmail.com
+
+gsettings set org.gnome.shell.extensions.dash-to-dock dock-fixed true
+gsettings set org.gnome.shell.extensions.dash-to-dock extend-height true
+gsettings set org.gnome.shell.extensions.dash-to-dock dash-max-icon-size 30
+gsettings set org.gnome.shell.extensions.dash-to-dock dock-position 'BOTTOM'
+gsettings set org.gnome.shell.extensions.dash-to-dock show-trash true
+gsettings set org.gnome.shell.extensions.dash-to-dock show-apps-at-top true
+gsettings set org.gnome.shell.extensions.dash-to-dock transparency-mode 'FIXED'
+gsettings set org.gnome.shell.extensions.dash-to-dock custom-theme-shrink true
+gsettings set org.gnome.shell.extensions.dash-to-dock running-indicator-style 'DOTS'
 ```
