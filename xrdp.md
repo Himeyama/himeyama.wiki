@@ -5,8 +5,7 @@ sudo apt install xrdp
 sudo adduser xrdp ssl-cert
 
 # 誰でも X を起動できるようにする
-sed -e 's/allowed_users=console/allowed_users=anybody/g' /etc/X11/Xwrapper.config | sudo tee /etc/X11/Xwrapper.co
-nfig
+sed -e 's/allowed_users=console/allowed_users=anybody/g' /etc/X11/Xwrapper.config | sudo tee /etc/X11/Xwrapper.config
 
 sudo service xrdp restart
 ```
