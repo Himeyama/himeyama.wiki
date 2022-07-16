@@ -1,26 +1,35 @@
 ## インストールとサービス開始
 
 ```bash
-sudo apt install xrdp
-sudo adduser xrdp ssl-cert
+$ sudo apt install xrdp
+$ sudo adduser xrdp ssl-cert
 
 # 誰でも X を起動できるようにする
-sed -e 's/allowed_users=console/allowed_users=anybody/g' /etc/X11/Xwrapper.config | sudo tee /etc/X11/Xwrapper.config
+$ sed -e 's/allowed_users=console/allowed_users=anybody/g' /etc/X11/Xwrapper.config | sudo tee /etc/X11/Xwrapper.config
 
-sudo service xrdp restart
+$ sudo service xrdp restart
 ```
 
 > **Note**
 > 
 > サービスが起動しない場合 (Ubuntu 22.04)
 > ```bash
-> lsof -i tcp:3389
+> $ lsof -i tcp:3389
 > ```
 > 
 > で `gnome-rem` が存在する場合、「共有」が有効なため無効にする。
 > 
 > ```bash
-> pkill gnome-rem
+> $ pkill gnome-rem
+> ```
+
+> **Note**
+> 
+> サービスが起動しても、ポートが存在しない場合
+> 
+> 正しい設定になっていない可能性があるので変更する。
+> ```bash
+> $ sudo nano /etc/xrdp/xrdp.ini
 > ```
 
 ## 接続
