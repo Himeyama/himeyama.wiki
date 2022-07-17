@@ -5,6 +5,13 @@ libreoffice_packages=$(apt list libreoffice-* 2>/dev/null | sed -E 's/\/.*?$//g'
 sudo apt purge -y $libreoffice_packages
 ```
 
+WSP Office のインストール
+===
+```bash
+wget https://wdl1.pcfg.cache.wpscdn.com/wpsdl/wpsoffice/download/linux/11664/wps-office_11.1.0.11664.XA_amd64.deb -P /tmp
+sudo apt install -y /tmp/wps-office_11.1.0.11664.XA_amd64.deb
+```
+
 Visual Studio Code のインストール
 ===
 ```bash
