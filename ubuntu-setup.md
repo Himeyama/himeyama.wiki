@@ -69,7 +69,7 @@ gsettings set org.gnome.desktop.sound theme-name 'Yaru'
 gsettings set org.gnome.desktop.wm.preferences button-layout 'appmenu:minimize,maximize,close'
 ```
 
-pyenv
+pyenv のインストール
 ===
 ```bash
 sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncursesw5-dev xz-utils tk-dev libxml2-dev libxmlsec1-dev libffi-dev liblzma-dev git
@@ -80,11 +80,17 @@ echo 'eval "$(pyenv init --path)"' | tee -a ~/.bashrc
 echo 'eval "$(pyenv virtualenv-init -)"' | tee -a ~/.bashrc
 ```
 
-rbenv
+rbenv のインストール
 ===
 ```bash
 sudo apt install -y autoconf bison build-essential libssl-dev libyaml-dev libreadline6-dev zlib1g-dev libncurses5-dev libffi-dev libgdbm6 libgdbm-dev libdb-dev
 curl -fsSL https://github.com/rbenv/rbenv-installer/raw/HEAD/bin/rbenv-installer | bash
 echo export PATH=\$HOME/.rbenv/bin:\$PATH | tee -a ~/.bashrc
 echo eval \"\$\(rbenv init -\)\" | tee -a ~/.bashrc
+```
+
+xrdp のインストール
+===
+```bash
+sudo apt install -y xrdp
 ```
