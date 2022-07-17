@@ -3,6 +3,7 @@
 ```bash
 sudo sed -i.bak -e "s%http://[^ ]\+%http://ftp.riken.go.jp/pub/Linux/ubuntu/%g" /etc/apt/sources.list
 sudo apt update
+sudo apt upgrade
 ```
 
 LibreOffice の削除
