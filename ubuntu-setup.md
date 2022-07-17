@@ -101,4 +101,5 @@ sudo apt install -y xrdp
 sudo update-locale LANG=ja_JP.UTF-8
 sudo sed -i 's/# ja_JP.UTF-8 UTF-8/ja_JP.UTF-8 UTF-8/' /etc/locale.gen
 locale-gen --keep-existing
+echo LANG=ja_JP.UTF8 tee $HOME/.bashrc -a
 ```
