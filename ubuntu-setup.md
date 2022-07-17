@@ -6,6 +6,12 @@ sudo apt update
 sudo apt upgrade
 ```
 
+OpenSSH のインストール
+===
+```bash
+sudo apt install -y openssh-server
+```
+
 LibreOffice の削除
 ===
 ```bash
