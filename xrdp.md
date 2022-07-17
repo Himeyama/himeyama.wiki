@@ -2,6 +2,11 @@
 
 ```bash
 $ sudo apt install xrdp
+```
+
+以下はできない場合
+---
+```bash
 $ sudo adduser xrdp ssl-cert
 
 # 誰でも X を起動できるようにする
