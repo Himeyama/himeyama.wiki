@@ -53,8 +53,8 @@ gnome-extensions enable dash-to-dock@micxgx.gmail.com
 ```
 
 ```bash
+# Ubuntu Dock の設定
 gnome-extensions enable ubuntu-dock@ubuntu.com
-
 gsettings set org.gnome.shell.extensions.dash-to-dock dock-fixed true
 gsettings set org.gnome.shell.extensions.dash-to-dock extend-height true
 gsettings set org.gnome.shell.extensions.dash-to-dock dash-max-icon-size 30
@@ -64,4 +64,10 @@ gsettings set org.gnome.shell.extensions.dash-to-dock show-apps-at-top true
 gsettings set org.gnome.shell.extensions.dash-to-dock transparency-mode 'FIXED'
 gsettings set org.gnome.shell.extensions.dash-to-dock custom-theme-shrink true
 gsettings set org.gnome.shell.extensions.dash-to-dock running-indicator-style 'DOTS'
+
+# テーマの設定
+gsettings set org.gnome.desktop.interface cursor-theme 'Yaru'
+gsettings set org.gnome.desktop.interface gtk-theme 'Yaru'
+gsettings set org.gnome.desktop.interface icon-theme 'Yaru'
+gsettings set org.gnome.desktop.sound theme-name 'Yaru'
 ```
