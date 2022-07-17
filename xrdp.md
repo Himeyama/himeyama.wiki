@@ -50,6 +50,10 @@ make -C dash-to-dock install
 
 # 一度ログアウト
 gnome-extensions enable dash-to-dock@micxgx.gmail.com
+```
+
+```bash
+gnome-extensions enable ubuntu-dock@ubuntu.com
 
 gsettings set org.gnome.shell.extensions.dash-to-dock dock-fixed true
 gsettings set org.gnome.shell.extensions.dash-to-dock extend-height true
