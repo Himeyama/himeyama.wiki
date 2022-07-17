@@ -98,8 +98,9 @@ sudo apt install -y xrdp
 日本語化
 ===
 ```
+sudo apt install language-pack-ja manpages-ja
 sudo update-locale LANG=ja_JP.UTF-8
 sudo sed -i 's/# ja_JP.UTF-8 UTF-8/ja_JP.UTF-8 UTF-8/' /etc/locale.gen
 locale-gen --keep-existing
-echo LANG=ja_JP.UTF8 tee $HOME/.bashrc -a
+echo export LANG=ja_JP.UTF8 | tee ~/.bashrc -a
 ```
