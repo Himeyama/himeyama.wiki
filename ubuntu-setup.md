@@ -1,3 +1,10 @@
+ミラーサーバーに変更
+===
+```bash
+sudo sed -i.bak -e "s%http://[^ ]\+%http://ftp.riken.ac.jp/Linux/ubuntu/%g" /etc/apt/sources.list
+sudo apt update
+```
+
 LibreOffice の削除
 ===
 ```bash
