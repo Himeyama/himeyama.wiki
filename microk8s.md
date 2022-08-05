@@ -105,7 +105,7 @@ microk8s start
 
 `microk8s reset` を使って Kubernetes を再初期化することもできます。
 
-
+- https://microk8s.io/docs/addon-dashboard
 
 
 
