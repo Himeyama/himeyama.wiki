@@ -1,0 +1,21 @@
+- Animaze
+- Audacity
+- Blender
+- CLIP STUDIO
+- Discord
+- DevToys
+- Docker Desktop
+- DroidCam Client
+- DroidCam OBS Plugin
+- Firefox
+- GIMP
+- Git
+- Inkscape
+- Visual Studio Code
+- Nvidia driver
+- OBS
+- PowerToys
+- ScreenToGif
+- Slack
+- Steam
+- WPS Office
