@@ -20,6 +20,8 @@ sudo /usr/local/texlive/2022/bin/x86_64-linux/tlmgr path add
 
 ## 作業ログ
 ```bash
+sudo mkdir -p /mnt/texlive
+sudo mount -t ext4 /dev/sdc1 /mnt/texlive
 cd /mnt/texlive
 sudo chown 1000:1000 .
 mkdir -p usr/local/texlive
