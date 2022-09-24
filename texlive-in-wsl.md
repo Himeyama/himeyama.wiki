@@ -13,6 +13,11 @@ sudo mount -t ext4 /dev/sdc1 /mnt/texlive
 df -h
 ```
 
+## パスの追加
+```bash
+sudo /usr/local/texlive/2022/bin/x86_64-linux/tlmgr path add
+```
+
 ## 作業ログ
 ```bash
 cd /mnt/texlive
