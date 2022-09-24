@@ -31,3 +31,11 @@ ln -s $(pwd)/.texlive2022 ~/.texlive2022
 sudo ln -s $(pwd)/usr/local/texlive /usr/local/texlive
 ln -s $(pwd)/texmf ~/texmf
 ```
+
+```bash
+sudo apt install autofs
+service autofs stop
+echo /mnt/vhd /etc/texlive.ext4 | sudo tee -a /etc/auto.master
+echo texlive -fstype=ext4,rw /dev/sdc1 | sudo tee -a /etc/texlive.ext4
+sudo service autofs start
+```
