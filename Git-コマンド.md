@@ -1,4 +1,4 @@
-# Git を始める
+## Git を始める
 > バージョン確認
 ```sh
 git --version
@@ -14,13 +14,13 @@ git init
 git config user.name "NAME"
 ```
 
-# 新規ファイル
+## 新規ファイル
 > リポジトリの状況を確認
 ```sh
 git status
 ```
 
-# ステージング
+## ステージング
 > `data.txt` をステージング
 ```sh
 git add data.txt
@@ -34,7 +34,7 @@ git add -A
 # git add .
 ```
 
-# コミット
+## コミット
 > コミット
 ```sh
 git commit -m 'MESSAGE'
@@ -56,7 +56,7 @@ git commit -a -m 'MESSAGE'
 git log
 ```
 
-# ヘルプ
+## ヘルプ
 > `git status` について調べる
 ```sh
 git status -help
@@ -67,7 +67,7 @@ git status -help
 git help --all
 ```
 
-# ブランチ
+## ブランチ
 > `hello-world` ブランチの作成
 ```sh
 git branch hello-world
@@ -98,10 +98,9 @@ git push --delete origin <ブランチ名>
 git checkout --orphan <ブランチ名>
 ```
 
+## リポジトリから秘密ファイルを削除
+以下参照されたい。
 
-
-
-
-
+https://docs.github.com/ja/enterprise-server@3.2/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository 
 
 
