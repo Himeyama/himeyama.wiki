@@ -88,7 +88,15 @@ git checkout hello-world
 git checkout -b hello-world
 ```
 
-# ブランチのマージ
+> リモートブランチの削除
+```sh
+git push --delete origin <ブランチ名>
+```
+
+> 空のブランチの作成
+```sh
+git checkout --orphan <ブランチ名>
+```
 
 
 
