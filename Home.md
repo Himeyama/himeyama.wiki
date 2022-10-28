@@ -1,3 +1,7 @@
+# Node.js
+- [インストール方法](https://github.com/nodesource/distributions/blob/master/README.md#deb)
+- [yarn 有効化](https://yarnpkg.com/getting-started/install)
+
 # Ruby
 - [jupyter-と-iruby-のインストール](jupyter-と-iruby-のインストール)
 - [GEM-作り](GEM-作り)
