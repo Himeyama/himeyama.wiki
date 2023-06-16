@@ -20,3 +20,8 @@ tsc --init
 >     "target": "ES2015",
 > ```
 
+> ビルド先の設定
+> ```json
+>     "outDir": "build",
+> ```
+
