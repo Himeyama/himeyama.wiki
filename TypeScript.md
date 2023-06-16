@@ -9,3 +9,8 @@ npm install -g typescript
 ```typescript
 x: number
 ```
+
+## tsconfig.json の生成
+```ps1
+tsc --init
+```
