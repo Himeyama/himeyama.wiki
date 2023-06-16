@@ -10,7 +10,13 @@ npm install -g typescript
 x: number
 ```
 
-## tsconfig.json の生成
+## tsconfig.json の生成と編集
 ```ps1
 tsc --init
 ```
+
+> バージョンの指定
+> ```json
+>     "target": "ES2015",
+> ```
+
