@@ -6,6 +6,6 @@ npm install -g typescript
 ```
 
 # 型ヒント
-```ts
+```typescript
 x: number
 ```
