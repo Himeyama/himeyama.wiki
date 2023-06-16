@@ -1,6 +1,11 @@
-# Node.js をインストールする
-# TypeScript をインストールする
+# 開発環境
+## Node.js をインストールする
+## TypeScript をインストールする
 ```ps1
 npm install -g typescript
 ```
 
+# 型ヒント
+```ts
+x: number
+```
