@@ -16,6 +16,13 @@ yarn init
 yarn add electron
 ```
 
+`package.json` に追加
+
+```json
+  "scripts":{
+    "start": "electron ."
+  }
+```
 
 
 
