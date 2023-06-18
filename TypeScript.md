@@ -102,6 +102,29 @@ let addThreeNumbers = (x: number, y: number, z: number): number => {
 - アクセサ...`get` や `set` を行う関数。
 - メソッド...オブジェクトに対する関数。
 
+> 例 1
+```typescript
+class Car{
+   make: string;
+   color: string;
+   doors: number;
+
+   constructor(make: string, color: string, doors: number = 1){
+      this.make = make;
+      this.color = color;
+      this.doors = doors;
+   }
+
+   get getMake() : string{
+      return this.make;
+   }
+
+   set setMake(make: string) {
+      this.make = make;
+   }
+}
+```
+
 
 
 
