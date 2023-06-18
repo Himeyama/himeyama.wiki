@@ -25,3 +25,66 @@ tsc --init
 >     "outDir": "build",
 > ```
 
+# 言語
+## 関数
+
+> 例1: 引数のある関数
+```typescript
+function func(message: string){
+  console.log(message);
+}
+
+func("Hello, world!");
+```
+
+> 例2: 引数と戻り値のある関数
+```typescript
+function func(message: string): string {
+  return "Hello, " + message + "!";
+}
+
+console.log(func("world"))
+```
+
+> 例3: 省略可能な引数
+```typescript
+function addNumbers (x: number, y?: number): number {
+    if (y === undefined) {
+        return x;
+    } else {
+        return x + y;
+    }
+}
+
+console.log(addNumbers(1, 2));
+console.log(addNumbers(1));
+```
+
+> 例4: 引数に規定値を設定
+```typescript
+function addNumbers (x: number, y = 25): number {
+   return x + y;
+}
+
+console.log(addNumbers(1, 2));
+console.log(addNumbers(1));
+```
+
+> 例5: 引数に構造体を設定
+```typescript
+interface Message {
+   text: string;
+   sender: string;
+}
+
+function displayMessage({text, sender}: Message) {
+    console.log(`Message from ${sender}: ${text}`);
+}
+
+displayMessage({sender: 'Christopher', text: 'hello, world'});
+```
+
+
+
+
+
