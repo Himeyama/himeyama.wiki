@@ -84,6 +84,18 @@ function displayMessage({text, sender}: Message) {
 displayMessage({sender: 'Christopher', text: 'hello, world'});
 ```
 
+> 例6: アロー関数
+```typescript
+let addThreeNumbers = (x: number, y: number, z: number): number => x + y + z;
+```
+
+```typescript
+let addThreeNumbers = (x: number, y: number, z: number): number => {
+   return x + y + z;
+}
+```
+
+
 
 
 
