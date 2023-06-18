@@ -24,6 +24,11 @@ yarn add electron
   }
 ```
 
+## typescript
+```ps1
+tsc --init
+```
+
 
 
 
